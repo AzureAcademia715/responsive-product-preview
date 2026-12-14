@@ -1,0 +1,220 @@
+// @desktop: 90rem;
+@mobile: 23.4rem;
+@border: .6rem;
+
+@Green500: hsl(158, 36%, 37%);
+@Green700: hsl(158, 42%, 18%);
+@Black: hsl(212, 21%, 14%);
+@Grey: hsl(228, 12%, 48%);
+@Cream: hsl(30, 38%, 92%);
+@White: hsl(0, 0%, 100%);
+
+.general-text() {
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    font-size: .75rem;
+    color: @Grey;
+}
+
+.product-text() {
+    font-weight: 700;
+    font-family: 'Fraunces', serif;
+    font-size: 2rem;
+}
+
+* {
+    margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+    .product-text();
+}
+
+p,
+button {
+    .general-text();
+    line-height: 1.6rem;
+    margin: 0;
+}
+
+button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    color: @White;
+    background-color: @Green500;
+    border: none;
+    border-radius: .5rem;
+    gap: .75rem;
+    padding: 0.9375rem 1.5rem;
+}
+
+button:hover {
+    color: @White;
+    background-color: @Green700;
+    cursor: pointer;
+}
+
+span {
+    font-weight: 700;
+}
+
+body {
+    margin: 0;
+}
+
+main {
+    height: 100vh;
+    padding: 2.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: @Cream;
+    box-sizing: border-box;
+}
+
+footer {
+    text-align: center;
+}
+
+.title {
+    letter-spacing: 0.3125rem;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.prodBG {
+    width: 34rem;
+    border-radius: @border;
+
+}
+
+.prodCard {
+    height: fit-content;
+    display: flex;
+    align-items: stretch;
+    background-color: @White;
+    border-radius: @border;
+}
+
+.perfume {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin: 0 4rem 0 0;
+    padding-right: 2.8rem;
+    border-radius: @border 0 0 @border;
+}
+
+.prodText {
+    width: 40%;
+    margin: 1rem 1.8rem;
+}
+
+.prices {
+    display: flex;
+    align-items: center;
+    gap: 1.1875rem;
+    margin-right: 5.7rem;
+}
+
+.currentPrice {
+    color: @Green500;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.oldPrice {
+    font-size: .71rem;
+    font-weight: 500;
+    color: @Grey;
+    text-decoration: line-through;
+}
+
+.cart {
+    margin: 5.8rem .2rem;
+}
+
+@media (max-width: 37.5rem) {
+    main {
+        height: auto;
+        min-height: 100vh;
+        padding: 1.75rem 1rem;
+    }
+
+    .prodBG {
+        width: 100%;
+        max-width: @mobile;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .prodCard {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+        max-width: none;
+    }
+
+    picture {
+        display: block;
+        height: 15rem;
+        overflow: hidden;
+        border-radius: @border @border 0 0;
+    }
+
+    picture .perfume {
+        width: 100%;
+        height: 15rem;
+        margin: 0;
+        padding: 0;
+        object-position: center 48%;
+        border-radius: @border @border 0 0;
+    }
+
+    .prodText {
+        width: 100%;
+        margin: 0;
+        padding: 1.5rem;
+        box-sizing: border-box;
+    }
+
+    .title {
+        font-size: .75rem;
+        line-height: 1;
+    }
+
+    h1 {
+        margin: 1.25rem 0 1rem;
+        line-height: 1;
+    }
+
+    p {
+        font-size: .875rem;
+        line-height: 1.65;
+    }
+
+    .prices {
+        gap: 1.1875rem;
+        margin: 1.5rem 0 1.25rem;
+    }
+
+    .currentPrice {
+        margin: 0;
+        font-size: 2rem;
+    }
+
+    .oldPrice {
+        margin: 0;
+        font-size: .8125rem;
+    }
+
+    button {
+        min-height: 3rem;
+        padding: .75rem 1.5rem;
+        font-size: .875rem;
+    }
+}
