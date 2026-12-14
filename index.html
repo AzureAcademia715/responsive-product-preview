@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+
+  <title>Frontend Mentor | Product preview card component</title>
+</head>
+
+<body>
+  <main class="product">
+    <section class="prodBG">
+      <section class="prodCard">
+        <picture>
+          <source media="(max-width :375px)" srcset="./images/image-product-mobile.jpg">
+          <source media="(min-width :376px)" srcset="./images/image-product-desktop.jpg">
+          <img class="perfume" src="./images/image-product-desktop.jpg" alt="A bottle of perfume on a table, with two leaves surrounding it."/>
+        </picture>
+        <section class="prodText">
+            <p class="title">Perfume</p>
+
+            <h1>Gabrielle Essence Eau De Parfum</h1>
+
+            <p>A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+            Perfumer-Creator for the House of CHANEL.</p>
+
+            <section class="prices">
+              <h2 class="currentPrice">$149.99</h2>
+              <h3 class="oldPrice">$169.99</h3>
+            </section>
+
+          <button type="button">
+            <img class="Cart" src="./images/icon-cart.svg" width="16px" height="16px" alt="A shopping cart icon."/>
+            <span>Add to Cart</span>
+          </button>
+          </section>
+        </section>
+      </section>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://azureacademia715.github.io/HTML-web-portfolio/">Joshua Williams</a>.
+  </footer>
+  
+</body>
+</html>
