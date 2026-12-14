@@ -49,6 +49,9 @@ main {
   background-color: hsl(30, 38%, 92%);
   box-sizing: border-box;
 }
+footer {
+  text-align: center;
+}
 .title {
   letter-spacing: 0.3125rem;
   text-transform: uppercase;
